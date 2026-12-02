@@ -1,0 +1,23 @@
+version: 1.0.0
+display_name: 交通执法信息系统升级运维招投标商机
+display_name_en: Transport Enforcement IT Upgrade and Support Tenders
+short_description: 交通执法系统升级运维商机查询与原文核验
+description: 查询交通执法信息系统升级或运维招投标线索，核验执法业务、系统对象及服务范围，区分设备和综合项目。
+default_prompt: 使用 $transport-enforcement-system-upgrade-maintenance-tender 查询交通执法信息系统升级运维招投标商机，说明证据和待核验事项。
+examples_zh:
+- 查询近30天交通执法信息系统升级运维招投标商机，先展示第一页并说明待核验事项。
+- 核验我提供的交通执法信息系统公告，整理升级或运维范围、接口、服务期限和资格要求。
+- 分析交通执法信息系统升级运维招中标情况，说明样本覆盖、服务范围与金额口径。
+examples_en:
+- Find recent transport enforcement information system upgrade and maintenance tenders,
+  starting with page one and noting unverified details.
+- Review my transport enforcement system notice for upgrade or maintenance scope,
+  interfaces, service period and eligibility requirements.
+- Analyze transport enforcement IT upgrade and maintenance tenders and awards, explaining
+  sample coverage, service scope and amount definitions.
+interface:
+  display_name: 交通执法信息系统升级运维招投标商机
+  short_description: 交通执法系统升级运维商机查询与原文核验
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $transport-enforcement-system-upgrade-maintenance-tender 查询交通执法信息系统升级运维招投标商机，说明证据和待核验事项。
